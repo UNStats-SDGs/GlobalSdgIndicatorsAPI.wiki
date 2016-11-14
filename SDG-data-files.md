@@ -2,7 +2,7 @@
 
 ## Main data files
 - `refAreas-allData.txt` : Normalized dataset, tab-delimited (UTF-8).  See Catalog files, Code lists, and Reference metadata files below for description of codes in this table. 
-- `countryData-ByRetion.txt`:  Normalized country dataset for each region, tab-delimited (UTF-8). 
+- `countryData-ByRegion.txt`:  Normalized country dataset for each region, tab-delimited (UTF-8). 
 - `regionalData.txt`: Normalized regional dataset, tab-delimited (UTF-8). 
 
 ## Summary tables
