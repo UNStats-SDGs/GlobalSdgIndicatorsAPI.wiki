@@ -7,10 +7,10 @@
 
 ## Summary tables
 - `countryData-ByRegion.txt` : Number of countries with available data for each region/series, across years
-- `countryData-ByRegion-values.txt` : Country data values for each region/series, across years
-- `countryData-ByRegion-nature.txt` : Nature of country data values for each region/series, across years
-- `regionalData-values.txt` : Regional data values for each series, across years
-- `regionalData-nature.txt` : Nature of regional data values for each series, across years
+- `countryData-ByRegion-values.txt` : Country data - values for each region/series, across years
+- `countryData-ByRegion-nature.txt` : Country data - nature of data values for each region/series, across years
+- `regionalData-values.txt` : Regional data - values for each series, across years
+- `regionalData-nature.txt` : Regional data - nature of data values for each series, across years
 
 ## Code lists
 - `nature.txt`: Description of data nature codes \(Country Data/Country Adjusted/Estimated...\)
